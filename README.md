@@ -728,6 +728,7 @@ robotics-roadmap-2026/
 - [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) — сотни алгоритмов с анимациями
 - [jslee02/awesome-robotics-libraries](https://github.com/jslee02/awesome-robotics-libraries) — библиотеки и симуляторы
 - [mithi/robotics-coursework](https://github.com/mithi/robotics-coursework) — каталог университетских курсов по робототехнике
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — сборник симуляторов, датасетов, бенчмарков и аппаратных платформ для обучения роботов.
 
 **Курсы и платформы**
 - [Duckietown](https://duckietown.com/) — открытая платформа для обучения автономному вождению
